@@ -1,7 +1,7 @@
 ### Hi, I'm Emmanuel Gyan
 
 **Full-Stack and Applied AI Product Engineer** based in Accra, Ghana.  
-I design and ship resilient, privacy-first web applications that solve real operational problems—combining offline-first PWAs, practical AI pipelines, financial or business analytics, and security-by-design.
+I design and ship resilient, privacy-first web applications that solve real operational problems; combining offline-first PWAs, practical AI pipelines, financial or business analytics, and security-by-design.
 
 ---
 
